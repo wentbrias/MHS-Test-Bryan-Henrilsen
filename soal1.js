@@ -11,7 +11,7 @@ function toLetterGrade(students) {
   if (students.score >= 70) return "B";
   if (students.score >= 60) return " C";
   if (students.score >= 50) return "D";
-  return "E";
+  return "E"
 }
 
 function studentWithGrade(students) {
